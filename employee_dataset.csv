@@ -1,0 +1,11 @@
+Age,Gender,Education_Level,Experience_Years,Department,Salary,Performance_Rating,Target_Promotion
+22,Male,Graduate,0,IT,25000,3,No
+25,Female,Postgraduate,2,HR,40000,4,Yes
+30,Female,Graduate,5,IT,55000,4,Yes
+28,Male,Graduate,3,Finance,48000,3,No
+35,Male,Postgraduate,8,IT,70000,5,Yes
+40,Female,Graduate,12,Management,90000,5,Yes
+23,Female,Graduate,1,HR,28000,3,No
+27,Male,Postgraduate,4,Finance,50000,4,Yes
+32,Male,Graduate,6,IT,62000,4,Yes
+29,Female,Graduate,3,HR,45000,3,No
